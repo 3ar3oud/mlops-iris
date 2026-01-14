@@ -1,0 +1,22 @@
+artifact_path: file:C:/Users/Asus/mlops-iris/mlruns/1/models/m-e2078df3a6d343ae80a67d43a05ecab0/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+mlflow_version: 3.8.1
+model_id: m-e2078df3a6d343ae80a67d43a05ecab0
+model_size_bytes: 989
+model_uuid: m-e2078df3a6d343ae80a67d43a05ecab0
+prompts: null
+run_id: f5ac7948d23d44239e9d154d1d372014
+utc_time_created: '2026-01-13 18:25:59.313446'
